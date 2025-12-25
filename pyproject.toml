@@ -6,7 +6,7 @@ build-backend = "hatchling.build"
 name = "example_package_NAVENTILATEN"
 version = "0.0.1"
 authors = [
-  { name="Example Author", email="author@example.com" },
+  { name="Valentine", email="alohafatcat@gmail.com" },
 ]
 description = "A small example package"
 readme = "README.md"
@@ -18,5 +18,5 @@ classifiers = [
 ]
 
 [project.urls]
-"Homepage" = "https://github.com/pypa/sampleproject"
-"Bug Tracker" = "https://github.com/pypa/sampleproject/issues"
+"Homepage" = "https://github.com/Naventilaten-Source/python_tutorial"
+"Bug Tracker" = "https://github.com/Naventilaten-Source/python_tutorial/issues"
